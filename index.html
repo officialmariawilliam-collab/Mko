@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Please wait</title>
+<style>
+body{
+  margin:0;
+  height:100vh;
+  background:#000;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:#fff;
+  font-family:Arial;
+}
+.box{
+  text-align:center;
+}
+.loader{
+  width:80px;
+  height:80px;
+  border:6px solid #333;
+  border-top:6px solid #00ff99;
+  border-radius:50%;
+  animation:spin 1s linear infinite;
+  margin:auto;
+}
+@keyframes spin{
+  100%{transform:rotate(360deg);}
+}
+.step{
+  margin-top:20px;
+  font-size:18px;
+}
+</style>
+</head>
+
+<body onclick="nextStep()">
+
+<div class="box">
+  <div class="loader"></div>
+  <div class="step" id="step">Loading 1 / 5</div>
+</div>
+
+<script>
+let ads = [
+ "https://removedidentification.com/sx5yb8e3z8?key=38d1b1203652866e4c433aeca79e0589",
+ "https://removedidentification.com/m3iybc1fa0?key=6182522e7ccbd78aa074c9a1f63bb622",
+ "https://removedidentification.com/jkc4277s?key=2d41648763639c53f9755b9049e263a7",
+ "https://removedidentification.com/zp3fi81ucp?key=89d83cfd332e552cbb31495a557a4e30",
+ "https://removedidentification.com/hdqykrsb?key=a1db151047628b0878ee4ab8ed5b90ac"
+];
+
+let i = 0;
+
+function nextStep(){
+  if(i < ads.length){
+    window.open(ads[i], "_blank");
+    i++;
+    document.getElementById("step").innerText =
+      "Loading " + (i+1) + " / 5";
+  } else {
+    window.location.href = "https://FINAL_VIDEO_OR_PAGE";
+  }
+}
+</script>
+
+</body>
+</html>
